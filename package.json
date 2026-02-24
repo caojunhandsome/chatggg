@@ -1,0 +1,25 @@
+{
+  "name": "chatggg-vue-app",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "@vitejs/plugin-legacy": "^5.4.3",
+    "vite": "^5.4.11"
+  },
+  "browserslist": [
+    "defaults",
+    "not IE 11",
+    "iOS >= 11",
+    "Android >= 7"
+  ]
+}
